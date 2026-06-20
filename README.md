@@ -1,4 +1,4 @@
-# 🌐 WarLens AI — Global Conflict Analytics & Economic Impact Platform
+ WarLens AI — Global Conflict Analytics & Economic Impact Platform
 
 > **"AI-Powered Global Conflict Analytics & Economic Impact Platform"**
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 Quick Start
+
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/warlens-ai.git
@@ -40,23 +40,16 @@ npm run dev
 ## 🏗️ Project Structure
 
 ```
-warlens/
-├── src/
-│   ├── components/Sidebar.jsx
-│   ├── data/wars.js               # All conflict data
-│   ├── pages/
-│   │   ├── Dashboard.jsx
-│   │   ├── WarAnalysis.jsx
-│   │   ├── AIInsights.jsx
-│   │   ├── WarCalculator.jsx
-│   │   ├── ConflictComparison.jsx
-│   │   ├── ConflictSimulator.jsx
-│   │   ├── DefenseSpending.jsx
-│   │   └── GlobalTrends.jsx
-│   ├── App.jsx
-│   └── index.css
-└── README.md
-```
+src/
+├── components/
+├── pages/
+├── services/
+├── data/
+├── assets/
+├── hooks/
+├── utils/
+├── App.jsx
+└── main.jsx
 
 ---
 
